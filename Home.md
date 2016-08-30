@@ -21,4 +21,4 @@
 
 ## 파일 및 폴더 구성
 
-파일 및 폴더 구성은 [File](https://github.com/riix/base/wiki/File) 을 참고해주세요.
+[파일 및 폴더 구성](https://github.com/riix/base/wiki/File) 문서를 참고해주세요.
