@@ -2,7 +2,7 @@
 
 ### Module
 
-<div>
+<div style="width: 100%;">
     <div style="float: left; width: 33.33%;">
 1
     </div>
