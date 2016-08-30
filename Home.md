@@ -24,13 +24,14 @@ CSS 운용은 LESS 문법으로 작성하여 출판시 전처리기를 통해 �
 
 ## 기능 구성
 
-BASE 의 기능 조각은 Javascript 의 의존성에 따라 Component 와 Module 로 나눠집니다.
+BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 
 ### Component
 이 자원들은 Javascript의 의존성이 없거나 낮습니다.
-정적인 UI를 구성하는 웹요소를 편의상 컴포넌트로 칭합니다. 
+정적인 UI를 구성하는 웹요소를 편의상 [컴포넌트](Component)로 칭합니다.
+ 
 ### Module
-동적 UI를 구성하는 웹요소를 편의상 모듈로 칭합니다. 
+동적 UI를 구성하는 웹요소를 편의상 [모듈](Module)로 칭합니다. 
 이 자원들은 Javascript의 의존성이 높습니다.
 
 ## 파일 및 폴더 구성
