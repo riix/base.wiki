@@ -8,21 +8,25 @@
 
 컴포넌트와 모듈 등 모든 자원들은 서로의 서비스에 영향을 주지 않도록 느슨한 결합도를 유지해야합니다.
 
-업무효율을 위해 nodeJS 기반의 프론트엔드 개발툴을 사용하는 대신 prepros 윈도우 애플리케이션을 통한 패키징으로 구성합니다.
+업무효율을 위해 nodeJS 기반의 프론트엔드 개발툴을 사용하는 대신 윈도우 애플리케이션을 통한 패키징으로 구성합니다.
 (Bundle, Optimizing 효과는 동일합니다.)
+
+CSS 구성은 LESS 로 기초작성하고 컴파일하여 출판합니다.
+
+## 원시 의존 자원
+
+[jQuery](https://jquery.com/), [Modernizr](https://modernizr.com/), [Normalize](https://necolas.github.io/normalize.css/), [Fontium](https://fontium.koism.com/)
 
 ## 기능 구성
 
 ### Component
-정적인 UI를 구성하는 디자인 요소를 편의상 컴포넌트로 칭합니다. 이 자원들은 Javascipt 의 의존성이 없거나 낮습니다.
+정적인 UI를 구성하는 웹요소를 편의상 컴포넌트로 칭합니다. 
+이 자원들은 Javascript의 의존성이 없거나 낮습니다.
 
 ### Module
-동적 UI를 구성하는 디자인 요소를 편의상 모듈로 칭합니다. 이 자원들은 Javascipt 의 의존성이 높습니다.
+동적 UI를 구성하는 웹요소를 편의상 모듈로 칭합니다. 
+이 자원들은 Javascript의 의존성이 높습니다.
 
 ## 파일 및 폴더 구성
 
 [파일 및 폴더 구성](https://github.com/riix/base/wiki/File) 문서를 참고해주세요.
-
-## 제작자
-
-riix, seosoo, yunjaa, eunsil
