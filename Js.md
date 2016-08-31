@@ -1,0 +1,23 @@
+* min/app.min.js - 웹사이트 애플리케이션, 모든 기능의 핵심을 담당.
+* min/module.min.js - 모듈 요소들의 집합체
+* min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
+
+## app.js
+
+```
+* ./app/_core.js
+* ./app/_util.js
+* ./app/_extension.js
+* ./app/_onboot.js
+* ./app/_ondomready.js
+* ./app/_onload.js
+* ./app/_onajaxload.js
+* ./app/_onscroll.js
+* ./app/_onresize.js
+* ./app/_onclick.js
+* ./app/_defer.js
+* ./app/_bind.js
+```
+## module.js
+
+## plugin.js
