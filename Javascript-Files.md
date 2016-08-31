@@ -7,18 +7,18 @@
 ## app.js
 
 ```
-* ./app/_core.js
-* ./app/_util.js
-* ./app/_extension.js
-* ./app/_onboot.js
-* ./app/_ondomready.js
-* ./app/_onload.js
-* ./app/_onajaxload.js
-* ./app/_onscroll.js
-* ./app/_onresize.js
-* ./app/_onclick.js
-* ./app/_defer.js
-* ./app/_bind.js
+./app/_core.js
+./app/_util.js
+./app/_extension.js
+./app/_onboot.js
+./app/_ondomready.js
+./app/_onload.js
+./app/_onajaxload.js
+./app/_onscroll.js
+./app/_onresize.js
+./app/_onclick.js
+./app/_defer.js
+./app/_bind.js
 ```
 ## module.js
 
