@@ -1,7 +1,6 @@
 # BASE Frontend Framework
 
-![img](http://ui.epasscni.com/img/github/badge.png)
-![img](http://img.naver.net/static/newsstand/up/2014/0715/092.gif)
+![img](https://github.com/riix/base/blob/master/thumbnail.png?raw=true)
 
 ## 소개
 
