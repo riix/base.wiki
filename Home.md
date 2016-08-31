@@ -33,10 +33,11 @@ CSS 운용은 LESS 문법으로 작성하여 출판시 전처리기를 통해 �
 ## 기능 구성
 
 BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
+각 기능은 HTML, LESS, Javascript 로 구성됩니다.
 
 ### [Component](Component)
-이 자원들은 Javascript의 의존성이 없거나 낮습니다.
 정적인 UI를 구성하는 웹요소를 편의상 [컴포넌트](Component)로 칭합니다.
+이 자원들은 Javascript의 의존성이 없거나 매우 낮습니다.
  
 ### [Module](Module)
 동적 UI를 구성하는 웹요소를 편의상 [모듈](Module)로 칭합니다. 
@@ -47,6 +48,10 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 [파일 및 폴더 구성](Files) 문서를 참고해주세요.
 
 ### [Javascript Files](Javascript-Files)
+
+### App.js
+### Plugin.js
+### Module.js
 
 ### [LESS Files](LESS-Files)
 
