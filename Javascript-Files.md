@@ -1,6 +1,8 @@
-* min/app.min.js - 웹사이트 애플리케이션, 모든 기능의 핵심을 담당.
-* min/module.min.js - 모듈 요소들의 집합체
-* min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
+```
+min/app.min.js - 웹사이트 애플리케이션, 모든 기능의 핵심을 담당.
+min/module.min.js - 모듈 요소들의 집합체
+min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
+```
 
 *.min.js 는 이미 압축과 병합을 마친 출판용 산출물입니다. 원시코드는 *.js 입니다.
 
