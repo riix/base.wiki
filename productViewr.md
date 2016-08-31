@@ -6,7 +6,7 @@
 
 ### Markup
 #### viewer 영역
-![이미지](../img/temp/@productView_01.png "viewer 영역 설명")
+![이미지](/riix/base/blob/master/snapshot/productView_01.png "viewer 영역 설명")
 
 ```html
 <div id="productViewr" class="viewr"><!-- productViewr -->
