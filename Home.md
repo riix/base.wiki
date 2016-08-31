@@ -1,6 +1,6 @@
 # BASE Frontend Framework
 
-![img](https://github.com/riix/base/blob/master/snapshot/thumbnail.png)
+![thumbnail](https://github.com/riix/base/blob/master/snapshot/thumbnail.png)
 
 ## 소개
 
