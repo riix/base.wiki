@@ -1,7 +1,7 @@
 # BASE Frontend Framework
 
-![img](http://img.naver.net/static/newsstand/up/2014/0715/092.gif).
-![img](http://www.epasscni.com/img/common/about.jpg).
+![img](http://img.naver.net/static/newsstand/up/2014/0715/092.gif)
+![img](http://www.epasscni.com/img/common/about.jpg)
 
 
 ## 소개
