@@ -3,7 +3,7 @@
 * Badge: 인라인 위치에 숫자, 카운트등의 상태를 나타내는 요소
 * Sticker: 썸네일, 이미지등 특정 요소 상위에 플로팅되어 상태를 나타내는 요소
 
-![배지/스티커](http://ui.epasscni.com/base/img/github/badge.png "배지와 스티커" )
+![배지와 스티커](http://ui.epasscni.com/img/github/badge.png)
 
 #### HTML
 
