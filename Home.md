@@ -34,19 +34,19 @@ CSS 운용은 LESS 문법으로 작성하여 출판시 전처리기를 통해 �
 
 BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 
-### [Component](https://github.com/riix/base/wiki/Component)
+### [Component](Component)
 이 자원들은 Javascript의 의존성이 없거나 낮습니다.
 정적인 UI를 구성하는 웹요소를 편의상 [컴포넌트](Component)로 칭합니다.
  
-### [Module](https://github.com/riix/base/wiki/Module)
+### [Module](Module)
 동적 UI를 구성하는 웹요소를 편의상 [모듈](Module)로 칭합니다. 
 이 자원들은 Javascript의 의존성이 높습니다.
 
 ## 파일 및 폴더 구성
 
-[파일 및 폴더 구성](https://github.com/riix/base/wiki/File) 문서를 참고해주세요.
+[파일 및 폴더 구성](Files) 문서를 참고해주세요.
 
-### [Javascript Files](https://github.com/riix/base/wiki/Javascript-Files)
+### [Javascript Files](Javascript-Files)
 
 ### [LESS Files](LESS-Files)
 
