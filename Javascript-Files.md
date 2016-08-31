@@ -41,3 +41,16 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ```
 
 ## plugin.js
+```
+./plugin/imagesloaded.js
+./plugin/alertify.custom-0.3.11.js
+./plugin/jRespond.js
+./plugin/jquery.backstretch.js
+./plugin/bideo.js
+./plugin/jquery.dotdotdot.js
+./plugin/jquery.fittext.js
+./plugin/jquery.bxslider.js
+./plugin/jquery.rwdImageMaps.js
+./plugin/modaal.js
+./plugin/swipe.js
+```
