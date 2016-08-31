@@ -1,4 +1,4 @@
-## 실제 게시되는 Javascript 파일 산출물
+## 실제 출판되어 게시되는 Javascript 파일 산출물
 ```
 min/app.min.js - 웹사이트 애플리케이션, 모든 기능의 핵심을 담당.
 min/module.min.js - 모듈 요소들의 집합체
