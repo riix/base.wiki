@@ -16,8 +16,8 @@ $.json.pc = {
         "code": "MAIN",
         "name": "메인",
         "src": "index.html",
-        "percent": 100,
-        "day": 10
+        "percent": 100, // 작업 진행률
+        "day": 10 // 페이지 작업시 걸린 날수
     },{
         "code": "a00",
         "name": "depth1",
@@ -29,8 +29,8 @@ $.json.pc = {
             "name": "gnb1_1",
             "src": "a01.filename.html",
             "percent": 0,
-            "start": '08-29',
-            "end": ''
+            "start": '08-29', // 페이지 시작 날짜
+            "end": '' // 페이지 종료 날짜
         }, {
             "code": "a02",
             "name": "gnb1_2",
