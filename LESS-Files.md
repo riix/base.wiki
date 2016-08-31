@@ -1,4 +1,7 @@
 ## Import
+
+모든 LESS 자원에 반드시 포함되어야할 LESS 자원
+
 ```
 ./import/_mixins.less
 ./import/_mixins_crossbrowser.less
@@ -9,15 +12,40 @@
 ```
 
 ## Theme
+
+추후 테마 역할로 기능하기 위한 장치
+
 ```
 ./theme/_theme_default.less
 ```
 
 ## Base
+
+기초 CSS 자원
+
 ```
 ./base/_font.less
+./base/_reset.less
+./base/_grid.less
+./base/_responsive.less
+./base/_common.less
+./base/_device.less
+./base/_ie.less
+./base/_mobile.less
+./base/_print.less
+./base/_text.less
 ```
+## Layout
+
+전체 레이아웃에 영향을 기치는 요소들에 대한 CSS 자원
+
+```
+./layout/_layout.less
+./layout/_navigation.less
+```
+
 ## Plugin
+
 ```
 ./plugin/_alertify.less
 ```
