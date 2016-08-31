@@ -26,6 +26,18 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ./app/_defer.js
 ./app/_bind.js
 ```
+
 ## module.js
+```
+./module/_alert.js
+./module/_helper.notify.js
+./module/_sticky.js
+./module/_tooltip.js
+./module/_modal.js
+./module/_fxSlidr.js
+./module/_tabSlidr.js
+./module/_productViewr.js
+./module/_datepickr.js
+```
 
 ## plugin.js
