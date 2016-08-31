@@ -44,7 +44,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 
 [파일 및 폴더 구성](https://github.com/riix/base/wiki/File) 문서를 참고해주세요.
 
-### Javascript Files
+### [Javascript Files](https://github.com/riix/base/wiki/Javascript-Files)
 
 ### LESS Files
 
