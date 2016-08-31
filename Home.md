@@ -1,7 +1,9 @@
 # BASE Frontend Framework
 
-![img](http://ui.epasscni.com/img/github/badge.png)
 ![img](http://img.naver.net/static/newsstand/up/2014/0715/092.gif)
+![img](http://ui.epasscni.com/img/github/badge.png)
+
+
 ## 소개
 
 웹서비스 로직 비중이 점차 클라이언트로 이동함에 따라 
