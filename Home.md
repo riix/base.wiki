@@ -85,14 +85,6 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 * [Map](Map) - DAUM Map API Helper, 지도 정보 표현 [미리보기](http://ui.epasscni.com/base/html_snippet/_map.html)
 * [Notify](Notify) - Alertify Helper, 알림 툴팁/메시지 표현 [미리보기](http://ui.epasscni.com/base/html_snippet/_notify.html)
 
-## 디렉토리 및 파일
-
-* [디렉토리 구성](%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%84%B1)
-* [Javascript Files](Javascript-Files)
-* [LESS Files](LESS-Files)
-* [CSS Files](CSS-Files)
-* [HTML Files (실물예제)](HTML-Files)
-
 ## 수정요구
 
 * Datepickr 수정 max, min date 버그
