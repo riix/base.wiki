@@ -13,10 +13,11 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ### app.js
 
 ```
-./app/_core.js
-./app/_util.js
-./app/_extension.js
-./app/_onboot.js
+./app/_core.js // Core
+./app/_util.js // 유틸리티
+./app/_extension.js // jQuery Extenstion
+
+./app/_onboot.js // 이벤트 형태별 변수 설정
 ./app/_ondomready.js
 ./app/_onload.js
 ./app/_onajaxload.js
@@ -24,20 +25,21 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ./app/_onresize.js
 ./app/_onclick.js
 ./app/_defer.js
-./app/_bind.js
+
+./app/_bind.js // 설정된 이벤트 할당 처리
 ```
 
 ### module.js
 ```
-./module/_alert.js
-./module/_helper.notify.js
-./module/_sticky.js
-./module/_tooltip.js
-./module/_modal.js
-./module/_fxSlidr.js
-./module/_tabSlidr.js
-./module/_productViewr.js
-./module/_datepickr.js
+./module/_alert.js // alertify
+./module/_helper.notify.js // alertify helper
+./module/_sticky.js // sticky
+./module/_tooltip.js // tooltip
+./module/_modal.js // layer popup
+./module/_fxSlidr.js // css animation slider
+./module/_tabSlidr.js // multi tab slider
+./module/_productViewr.js // mall product image viewe
+./module/_datepickr.js // datepicker ui
 ```
 
 ### plugin.js
