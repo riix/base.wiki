@@ -43,7 +43,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 이 자원들은 Javascript의 의존성이 없거나 매우 낮습니다.
 
 * [Badge](Badge) - 문자/숫자 추가 표시 정보 [미리보기](http://ui.epasscni.com/base/html_snippet/_badge.html)
-* [Breadcrumb](Breadcrumb) - 사용자 브라우징 현재 위치 표기 [미리보기](http://ui.epasscni.com/base/html_snippet/_breadcrumb.html)
+* [Breadcrumb](Breadcrumb) - 사용자 브라우징 현재 위치 표기
 * [Button](Button) - 버튼 요소 [미리보기](http://ui.epasscni.com/base/html_snippet/_button.html)
 * [Comment](Comment) - 댓글 입력양식과 목록 [미리보기](http://ui.epasscni.com/base/html_snippet/_comment.html)
 * [Divider](Divider) - 블록 엘리먼트 구획 나누기 [미리보기](http://ui.epasscni.com/base/html_snippet/_divider.html)
