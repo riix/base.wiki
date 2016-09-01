@@ -69,8 +69,8 @@
 ./component/_list.less
 ./component/_media.less
 ./component/_pagination.less
-./component/_progress.less"
-./component/_step.less"
+./component/_progress.less
+./component/_step.less
 ./component/_tab.less
 ./component/_table.less
 ./component/_thumbnail.less
@@ -80,7 +80,7 @@
 ## Module
 ```
 ./module/_overlay.less
-./module/_datepickr.less"
+./module/_datepickr.less
 ./module/_tooltip.less
 ./module/_indicator.less
 ./module/_parallax.less
