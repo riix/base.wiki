@@ -38,6 +38,8 @@
 @theme-tab-line-border-color        : #e0e0e0;
 @theme-tab-line-border-color-active : @primary;
 @theme-tab-line-bg-color            : #fff;
+@theme-tab-bg-color                 : #666;
+@theme-tab-bg-color-active          : #999;
 
 @tab-height                         : @theme-tab-height;
 @tab-padder-horizon                 : @theme-tab-padder-horizon;
@@ -46,6 +48,9 @@
 @tab-line-border-color              : @theme-tab-line-border-color;
 @tab-line-border-color-active       : @theme-tab-line-border-color-active;
 @tab-line-bg-color                  : @theme-tab-line-bg-color;
+
+@tab-bg-color                       : @theme-tab-bg-color;
+@tab-bg-color-active                : @theme-tab-bg-color-active;
 ```
 
 #### Class
@@ -88,8 +93,8 @@
 		&:hover,
 		&.in {
 			span {
-				background-color: #ddd;
-				color: #333;
+				background-color: @tab-bg-color-active;
+				color: @tab-text-color;
 			}
 		}
 		&:first-child {
@@ -105,7 +110,7 @@
 		border-left-width: 1px;
 		border-style: solid;
 		border-color: @tab-line-border-color;
-		background-color: #333;		
+		background-color: @tab-bg-color;		
 	}
 }
 
@@ -224,8 +229,17 @@ ul.tab-list {
 		li {
 			float: none;
 			margin-bottom: -1px;
+			&:first-child {
+				span {
+					border-top-width: 0;
+				}
+			}
 			a {
 				margin-left: 0;
+			}
+			span {
+				border-left-width: 0;
+				border-top-width: 1px;
 			}
 		}
 	}
