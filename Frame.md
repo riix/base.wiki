@@ -1,5 +1,8 @@
 ### Frame
 
+안내문이나 주의사항 등을 표현하는 단 블록 요소.
+주로 실선이나 배경색 등으로 표현됩니다.
+
 #### HTML
 ```html
 <div class="frame frame-a">
