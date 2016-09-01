@@ -12,6 +12,8 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 
 ### app.js
 
+아래 장치들을 이용해 작성된 모든 웹자원들을 애플리케이션화 합니다.
+
 ```html
 ./app/_core.js // Core
 ./app/_util.js // 유틸리티
