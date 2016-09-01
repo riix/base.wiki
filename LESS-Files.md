@@ -16,7 +16,9 @@
 추후 테마 역할로 기능하기 위한 장치
 
 ```
-./theme/_theme_default.less // 테마 설정, _base.less 를 기본값으로 인정하고 필요에 따라 변형
+// 테마 설정
+// _base.less 를 기본값으로 인정하고 필요에 따라 변형
+./theme/_theme_default.less
 ```
 
 ## Base
