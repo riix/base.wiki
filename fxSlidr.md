@@ -1,6 +1,7 @@
 ### fxSlidr
 
-main page 등에 쓰이는 비쥬얼 슬라이더
+주로 메인, 서브메인 페이지의 Jumbotron 영역에 사용되는 슬라이더입니다.
+CSS 애니메이션 기능이 포함되어 입체적인 효과가 표현됩니다.
 
 ### Options
 
@@ -78,14 +79,14 @@ typho: { // 슬라이더 내부 대상에 적용되는 효과
 ```javascript
 $('#jumbotron').fxSlidr({
     // fx: 'fxSlide',
-    //fx: 'fxCrossFade',
-    fx: 'fxFadeSlide',
+    // fx: 'fxCrossFade',
     // fx: _fxSliderFx,
     // fx: 'fxFall',
     // fx: 'fxStickIt',
     /// fx: 'fxCrossFade',
     // fx: 'fxCliffDiving',
     // fx: 'fxPushReveal',
+    fx: 'fxFadeSlide',
     autoPlay: true,
     css3animation: true,
     prev: '.section-jumbotron a.prev',
