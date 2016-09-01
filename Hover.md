@@ -1,6 +1,7 @@
 ### Hover
 
-Mouse hover effect
+마우스 오버 효과를 정의합니다.
+CSS를 통해 투명도나 스케일 등의 효과가 적용됩니다.
 
 #### HTML
 ```html
@@ -14,14 +15,14 @@ Mouse hover effect
 
 ##### Reveal
 
-클래스에 따라 mouse over시 cover에 애니메이션 효과를 줄 수 있습니다. 
+클래스 정의에 따라 mouse over시 cover에 애니메이션 효과를 줄 수 있습니다. 
 
-1. fade-in : opacity값 변화로 cover가 사라진다.
-2. fade-out : fade-in 반대효과
-3. slide-left : cover가 왼쪽으로 슬라이드 된다.
-4. slide-up : cover가 위로 슬라이드 된다.
-5. slide-down : cover가 아래로 슬라이드 된다.
-6. rotate : cover가 오른쪽 아래를 기준으로 rotate 된다.
+* `fade-in` : opacity값 변화로 cover가 사라진다.
+* `fade-out` : fade-in 반대효과
+* `slide-left` : cover가 왼쪽으로 슬라이드 된다.
+* `slide-up` : cover가 위로 슬라이드 된다.
+* `slide-down` : cover가 아래로 슬라이드 된다.
+* `rotate` : cover가 오른쪽 아래를 기준으로 rotate 된다.
 
 ```html
 <div class="reveal fade-in">
