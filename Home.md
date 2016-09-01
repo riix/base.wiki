@@ -43,6 +43,9 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 동적 UI를 구성하는 웹요소를 편의상 [모듈](Module)로 칭합니다. 
 이 자원들은 Javascript의 의존성이 높습니다.
 
+## 브라우저 호환성(Cross-Browsing)
+Microsoft Internet Explorer 9+, Modern Browsers (Chrome, FF, Opera, Safari)
+
 ## 바로가기
 
 * [파일 및 폴더 구성](%ED%8C%8C%EC%9D%BC-%EB%B0%8F-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%84%B1)
