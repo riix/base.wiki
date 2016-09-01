@@ -26,6 +26,9 @@ CSS 운용은 LESS 문법으로 작성하여 출판시 전처리기를 통해 �
 윈도우 애플리케이션을 통한 패키징으로 구성합니다.
 (Bundle, Optimizing 효과는 동일합니다.)
 
+## 브라우저 호환성(Cross-Browsing)
+Microsoft Internet Explorer 9+, Modern Browsers (Chrome, FF, Opera, Safari)
+
 ## 원시 의존 자원
 
 [jQuery](https://jquery.com/), [Modernizr](https://modernizr.com/), [Normalize](https://necolas.github.io/normalize.css/), [Fontium](https://fontium.koism.com/)
@@ -82,9 +85,6 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 
 * [Map](Map) - DAUM Map API Helper, 지도 정보 표현
 * [Notify](Notify) - Alertify Helper, 알림 툴팁/메시지 표현
-
-## 브라우저 호환성(Cross-Browsing)
-Microsoft Internet Explorer 9+, Modern Browsers (Chrome, FF, Opera, Safari)
 
 ## 디렉토리 및 파일
 
