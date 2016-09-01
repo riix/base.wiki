@@ -32,6 +32,10 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ```
 
 ### module.js
+
+BASE 의 부가 기능들을 담당하는 장치들입니다.
+필요할 경우에만 선별하여 탑재합니다.
+
 ```html
 ./module/_alert.js // alertify
 ./module/_helper.notify.js // alertify helper
@@ -45,6 +49,10 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ```
 
 ### plugin.js
+
+오픈 소스 플러그인 탑재를 위한 장치들입니다.
+필요할 경우에만 선별하여 탑재합니다.
+
 ```html
 ./plugin/imagesloaded.js
 ./plugin/alertify.custom-0.3.11.js
