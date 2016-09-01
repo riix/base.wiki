@@ -1,9 +1,9 @@
-### icon
+### Icon
 
-사이트 커스텀 아이콘(background image)과 [fontium](https://fontium.koism.com/service/ "아이콘폰트 사이트")(다양한 아이콘을 제공하는 폰트- IE8 이상 지원)를 사용할 수 있습니다.
+[IR 기법](http://darum.daum.net/convention/css/css_ir)을 사용해 [시맨틱](https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EC%9B%B9) 정보를 유지하고 이미지 정보를 표현합니다.
+경우에 따라 [fontium](https://fontium.koism.com/service/ "아이콘 폰트 사이트")(다양한 아이콘을 제공하는 폰트- IE8 이상 지원)를 사용합니다.
 
-fonti로 지원되는 아이콘 종류는 사이트에서 확인하세요.
-
+*Fontium 아이콘 조회 (https://fontium.koism.com/example/)
 
 #### HTML
 ```html
