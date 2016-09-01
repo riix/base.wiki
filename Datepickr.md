@@ -1,9 +1,10 @@
-### datapickr
+### Datapickr
 
-달력에서 날짜를 선택하는 팝업입니다.
+달력 UI를 통해 날짜를 선택하는 기능입니다.
 
 `.js-datepickr` 클래스를 삽입하면 datapicker를 호출 할 수 있습니다.
-최대 10글자로 제한하며, 입력형식은  `yyy-mm-dd`으로 입력되지 않으면 오류메시지가 출력됩니다.
+최대 10글자로 제한하며, 입력형식은  `yyy-mm-dd`.
+선택 오류시 안내 메시지가 출력됩니다.
 
 ### Options
 
@@ -21,8 +22,3 @@ appendAfter: true // 클릭한 객체의 다음 요소로 삽입할 것인지 �
 <input type="text" class="text" readonly="readonly" data-min="2016-08-20" data-max="2017-08-20" /> 
 ```
 
-### Javascript
-
-```javascript
-
-```
