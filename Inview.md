@@ -10,8 +10,8 @@
 
 ```html
 <div class="js-inview">..</div>
-<div class="js-inview"  data-delay="1">..</div>
-<div class="js-inview"  data-delay="2">..</div>
+<div class="js-inview" data-delay="1">..</div>
+<div class="js-inview" data-delay="2">..</div>
 ```
 
 #### LESS
