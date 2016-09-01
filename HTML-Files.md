@@ -7,7 +7,7 @@
 * [_badge.html](_badge.html) - 문자/숫자 추가 표시 정보
 * [_button.html](_button.html) - 버튼 요소
 * [_comment.html](_comment.html) - 댓글 입력양식과 목록
-* [_datepickr.html](_datepickr.html) 
+* [_datepickr.html](_datepickr.html) - 날짜 선택 UI
 * [_divider.html](_divider.html) - 블록 엘리먼트 구획 나누기
 * [_form.html](_form.html) - 입력 양식 객체와 폼
 * [_frame.html](_frame.html) - 안내문이나 주의사항 등을 표현하는 단 블록 요소
