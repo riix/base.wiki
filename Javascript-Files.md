@@ -12,7 +12,7 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 
 ### app.js
 
-```
+```javascript
 ./app/_core.js // Core
 ./app/_util.js // 유틸리티
 ./app/_extension.js // jQuery Extenstion
@@ -30,7 +30,7 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ```
 
 ### module.js
-```
+```javascript
 ./module/_alert.js // alertify
 ./module/_helper.notify.js // alertify helper
 ./module/_sticky.js // sticky
@@ -43,7 +43,7 @@ min/plugin.min.js - 외부 오픈 소스 플러그인 집합체
 ```
 
 ### plugin.js
-```
+```javascript
 ./plugin/imagesloaded.js
 ./plugin/alertify.custom-0.3.11.js
 ./plugin/jRespond.js
