@@ -42,28 +42,27 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 정적인 UI를 구성하는 웹요소를 편의상 `컴포넌트(Component)`로 칭합니다.
 이 자원들은 Javascript의 의존성이 없거나 매우 낮습니다.
 
-* [Badge](Badge) - 문자/숫자 추가 표시 정보
-* [Breadcrumb](Breadcrumb) - 사용자 브라우징 현재 위치 표기
-* [Button](Button) - 버튼 요소
-* [Comment](Comment) - 댓글 입력양식과 목록
-* [Divider](Divider) - 블록 엘리먼트 구획 나누기
-* [Form](Form) - 입력 양식 객체와 폼
-* [Frame](Frame) - 안내문이나 주의사항 등을 표현하는 단 블록 요소
-* [Grid](Grid) - 단 나눔, 그리드 시스템
-* [Hover](Hover) - 마우스 오버 효과
+* [Badge](Badge) - 문자/숫자 추가 표시 정보 [미리보기](http://ui.epasscni.com/base/html_snippet/_badge.html)
+* [Breadcrumb](Breadcrumb) - 사용자 브라우징 현재 위치 표기 [미리보기](http://ui.epasscni.com/base/html_snippet/_breadcrumb.html)
+* [Button](Button) - 버튼 요소 [미리보기](http://ui.epasscni.com/base/html_snippet/_button.html)
+* [Comment](Comment) - 댓글 입력양식과 목록 [미리보기](http://ui.epasscni.com/base/html_snippet/_comment.html)
+* [Divider](Divider) - 블록 엘리먼트 구획 나누기 [미리보기](http://ui.epasscni.com/base/html_snippet/_divider.html)
+* [Form](Form) - 입력 양식 객체와 폼 [미리보기](http://ui.epasscni.com/base/html_snippet/_form.html)
+* [Frame](Frame) - 안내문이나 주의사항 등을 표현하는 단 블록 요소 [미리보기](http://ui.epasscni.com/base/html_snippet/_frame.html)
+* [Grid](Grid) - 단 나눔, 그리드 시스템 [미리보기](http://ui.epasscni.com/base/html_snippet/_grid.html)
+* [Hover](Hover) - 마우스 오버 효과 [미리보기](http://ui.epasscni.com/base/html_snippet/_hover.html)
 * [Icon](Icon) - 아이콘
-* [Inview](Inview) - Inview Reveal 효과
-* [Label](Label) - 레이블(라벨)
+* [Label](Label) - 레이블(라벨) [미리보기](http://ui.epasscni.com/base/html_snippet/_label.html)
 * [Layout](Layout) - 레이아웃 정의
-* [Media](Media) - 미디어 요소
-* [Pagination](Pagination) - 페이징 요소
-* [Progress](Progress) - 프로그레스 바
-* [Step](Step) - 단계 표시, 스텝 위자드
-* [Tab](Tab) - 탭
+* [Media](Media) - 미디어 요소 [미리보기](http://ui.epasscni.com/base/html_snippet/_media.html)
+* [Pagination](Pagination) - 페이징 요소 [미리보기](http://ui.epasscni.com/base/html_snippet/_pagination.html)
+* [Progress](Progress) - 프로그레스 바 [미리보기](http://ui.epasscni.com/base/html_snippet/_progress.html)
+* [Step](Step) - 단계 표시, 스텝 위자드 [미리보기](http://ui.epasscni.com/base/html_snippet/_step.html)
+* [Tab](Tab) - 탭 [미리보기](http://ui.epasscni.com/base/html_snippet/_tab.html)
 * [Table](Table) - 테이블
-* [Text](Text) - 기본 텍스트 속성 정의
-* [Thumbnail](Thumbnail) - 썸네일
-* [Transition](Transition) - CSS 트랜지션 효과
+* [Text](Text) - 기본 텍스트 속성 정의 [미리보기](http://ui.epasscni.com/base/html_snippet/_text.html)
+* [Thumbnail](Thumbnail) - 썸네일 [미리보기](http://ui.epasscni.com/base/html_snippet/_thumbnail.html)
+* [Transition](Transition) - CSS 트랜지션 효과 [미리보기](http://ui.epasscni.com/base/html_snippet/_transition.html)
 
 ### Module
 동적 UI를 구성하는 웹요소를 편의상 `모듈(Module)`로 칭합니다. 
@@ -71,20 +70,20 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 
 #### Module 일반
 
-* [Datepickr](Datepickr) - 날짜 선택 UI
-* [fxSlidr](fxSlidr) - CSS3 애니메이션 슬라이더
-* [Modalr](Modalr) - 레이어 팝업 구현
-* [Inview](Inview) - Viewport Inview Revel 효과
-* [Parallax](Parallax) - 시차 스크롤 Parallax 효과
-* [ProductViewr](ProductViewr) - 쇼핑몰 제품 이미지 보기
-* [Sticky](Sticky) - 플로팅 객체 스티키 기능 구현
-* [TabSlidr](TabSlidr) - 다중 탭 슬라이더
-* [Tooltip](Tooltip) - 툴팁 구현
+* [Datepickr](Datepickr) - 날짜 선택 UI [미리보기](http://ui.epasscni.com/base/html_snippet/_datepickr.html)
+* [fxSlidr](fxSlidr) - CSS3 애니메이션 슬라이더 [미리보기](http://ui.epasscni.com/base/html_snippet/_fxSlidr.html)
+* [Modalr](Modalr) - 레이어 팝업 구현 [미리보기](http://ui.epasscni.com/base/html_snippet/_modal.html)
+* [Inview](Inview) - Viewport Inview Revel 효과 [미리보기](http://ui.epasscni.com/base/html_snippet/_inview.html)
+* [Parallax](Parallax) - 시차 스크롤 Parallax 효과 [미리보기](http://ui.epasscni.com/base/html_snippet/_parallax.html)
+* [ProductViewr](ProductViewr) - 쇼핑몰 제품 이미지 보기 [미리보기](http://ui.epasscni.com/base/html_snippet/_productViewr.html)
+* [Sticky](Sticky) - 플로팅 객체 스티키 기능 구현 [미리보기](http://ui.epasscni.com/base/html_snippet/_sticky.html)
+* [TabSlidr](TabSlidr) - 다중 탭 슬라이더 [미리보기](http://ui.epasscni.com/base/html_snippet/_tabSlidr.html)
+* [Tooltip](Tooltip) - 툴팁 구현 [미리보기](http://ui.epasscni.com/base/html_snippet/_tooltip.html)
 
 #### 오픈 소스 Plug-In/API Helper
 
-* [Map](Map) - DAUM Map API Helper, 지도 정보 표현
-* [Notify](Notify) - Alertify Helper, 알림 툴팁/메시지 표현
+* [Map](Map) - DAUM Map API Helper, 지도 정보 표현 [미리보기](http://ui.epasscni.com/base/html_snippet/_map.html)
+* [Notify](Notify) - Alertify Helper, 알림 툴팁/메시지 표현 [미리보기](http://ui.epasscni.com/base/html_snippet/_notify.html)
 
 ## 디렉토리 및 파일
 
