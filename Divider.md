@@ -1,5 +1,7 @@
 ### Divider
 
+블록 엘리먼트 구획을 나눕니다.
+
 #### HTML
 ```html
  <div class="divider" aria-hidden="true"></div>
