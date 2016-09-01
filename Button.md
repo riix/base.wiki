@@ -1,12 +1,14 @@
 ### Button
 
-* 버튼요소
+버튼 요소를 정의합니다.
+정렬 옵션의 경우 section-button 으로 래핑하고 is-left, is-right 등으로 정렬 상태를 조정합니다.
 
 #### Screenshot
 
-![screenshot](/riix/base/blob/master/snapshot/button.png);
+![screenshot](http://github.com/riix/base/raw/master/snapshot/button.png)
 
- #### HTML
+
+#### HTML
 
  ```html
  <a href="javascript:;" class="button"><span>확인</span></a>
