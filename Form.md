@@ -1,6 +1,6 @@
 ### Form
 
-Form 요소 관련
+입력 양식 객체와 폼
 
 #### HTML
 
@@ -141,8 +141,9 @@ Form 요소 관련
 
 ```
 
+복수의 radio/checkbox는 개발 편의상, label로 감싸서 표현하는 간접 정의 방법을 사용합니다.
+
 ```html
-/* 복수의 radio/checkbox는 label로 감싸서 표현 */
 <div>
     <label>
         <input type="radio" id="" name="multiradio" class="radio" />
@@ -155,30 +156,6 @@ Form 요소 관련
     <label>
         <input type="radio" id="" name="multiradio" class="radio" />
         MultiradioC
-    </label>
-    <label>
-        <input type="radio" id="" name="multiradio" class="radio" />
-        MultiradioD
-    </label>
-    <label>
-        <input type="radio" id="" name="multiradio" class="radio" />
-        MultiradioE
-    </label>
-    <label>
-        <input type="radio" id="" name="multiradio" class="radio" />
-        MultiradioF
-    </label>
-    <label>
-        <input type="radio" id="" name="multiradio" class="radio" />
-        MultiradioG
-    </label>
-    <label>
-        <input type="radio" id="" name="multiradio" class="radio" />
-        MultiradioH
-    </label>
-    <label>
-        <input type="radio" id="" name="multiradio" class="radio" />
-        MultiradioI
     </label>
 </div>
 
