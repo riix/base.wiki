@@ -3,7 +3,7 @@
 #### HTML
 ```html
 <div class="tab-wrap">
-    <ul class="tab-list tab-a is-two">
+    <ul class="tab-list tab-a">
         <li class="in"><a href="#!"><span>Tab 1</span></a></li>
         <li><a href="#!"><span>Tab 2</span></a></li>
     </ul>
@@ -21,7 +21,7 @@
 
 <!-- is-vertical -->
 <div class="tab-wrap">
-    <ul class="tab-list tab-e is-three is-vertical">
+    <ul class="tab-list tab-d is-vertical">
         <li class="in"><a href="#!"><span>Looooooong Tab 1</span></a></li>
         <li><a href="#!"><span>Tab 2</span></a></li>
         <li><a href="#!"><span>Tab 3</span></a></li>
@@ -57,42 +57,48 @@
 
 // has line
 .set-line(){
+	height: @tab-height + 1;
 	li {
+		height: @tab-height;
+		span {
+			height: @tab-height;
+			line-height: @tab-height;
+			border-style: solid;
+			border-width: 1px;
+			border-color: @tab-line-border-color;
+			border-bottom-width: 2px;
+			border-bottom-color: @tab-line-border-color-active;
+			background-color: @tab-line-bg-color;
+		}
 		&:hover,
 		&.in {
-			a {
+			span {
 				border-color: @tab-line-border-color-active;
 				border-bottom-color: @tab-line-bg-color;
 			}
 		}
-	}
-	a {
-		border-style: solid;
-		border-width: 1px;
-		border-color: @tab-line-border-color;
-		border-bottom-width: 2px;
-		border-bottom-color: @tab-line-border-color-active;
-		background-color: @tab-line-bg-color;
 	}
 }
 
 // has bg
 .set-bg(){
 	li {
+		height: @tab-height;
+		line-height: @tab-height;
 		&:hover,
 		&.in {
-			a {
+			span {
 				background-color: #ddd;
 				color: #333;
 			}
 		}
 		&:first-child {
-			a { 
+			span { 
 				border-left-width: 0;
 			}
 		}
 	}
-	a {
+	span {
 		margin-left: 0;
 		color: #fff;
 		border-width: 0;
@@ -105,7 +111,16 @@
 
 // full width
 .set-full(){
+	display: table;
+	table-layout: fixed;
+	width: 100%;
 	li {
+		display: table-cell;
+		width: 100%;
+		height: 100%;
+		float: none;
+		text-align: center;
+		vertical-align: middle;
 		&:hover,
 		&.in {
 			span { font-weight: bold; }
@@ -124,6 +139,10 @@
 	li {
 		margin-bottom: -2px;
 	}
+	a { 
+		height: @tab-height;
+		line-height: @tab-height;
+	}
 }
 
 .set-tab(@type: c) when (@type = c){
@@ -135,27 +154,18 @@
 	.set-bg();
 }
 
-.set-tab(@type: e) when (@type = e){
-	.set-full();
-	li {
-		&:hover,
-		&.in {
-			a {
-				border-color: @tab-line-border-color-active;
-				background-color: transparent;
-			}
-		}
-	}
-	a {
-		color: #fff;
-		border-style: solid;
-		border-width: 1px;
-		border-color: #333;
-		background-color: #333;
-	}
+// tabSlidr thumbnail tab
+ul.tab {
+	.reset();
+    .clearfix();
+    *zoom: 1;
+    > li {
+        float: left;
+    }
 }
 
-ul.tab {
+// Tab
+ul.tab-list {
     .reset();
     .clearfix();
     *zoom: 1;
@@ -168,34 +178,33 @@ ul.tab {
 	position: relative;
 	z-index: 1;
 	li {
-		display: table;
-		table-layout: fixed;
-		height: @tab-height;
-		margin-left: -1px;
+		a { 
+			display: block;
+			margin-left: -1px;
+		}
+		&:first-child {
+			a {
+				margin-left: 0;
+			}
+		}
 		&:hover,
 		&.in {
-			a {
+			span {
 				z-index: 2;
 				color: @tab-text-color-active;
 			}
 		}
 		&:hover {
-			a {
+			a, span {
 				text-decoration: none;
 			}
 		}
-		&:first-child {
-			a { margin-left: 0; }
-		}
 	}
-	a {
+	span {
 		position: relative;
 		z-index: 1;
-		display: table-cell;
-		width: 100%;
-		padding: 0 @tab-padder-horizon;
-		text-align: center;
-		vertical-align: middle;
+		display: block;
+		padding: 0 20px;
 		color: @tab-text-color;
 		.transition(~'all .1s');
 	}
@@ -209,34 +218,20 @@ ul.tab {
 			}
 		}
 	}
-	// size
-	&.is-two {
-		li {
-			.col(1, 2);
-		}
-	}
-	&.is-three {
-		li {
-			.col(1, 3);
-		}
-	}
-	&.is-four {
-		li {
-			.col(1, 4);
-		}
-	}
-	&.is-five {
-		li {
-			.col(1, 5);
-		}
-	}
 
 	// direction
 	&.is-vertical {
 		li {
 			float: none;
 			margin-bottom: -1px;
+			a {
+				margin-left: 0;
+			}
 		}
+	}
+
+	&.full {
+		.set-full();
 	}
 }
 ```
@@ -244,21 +239,18 @@ ul.tab {
 #### LESS
 ```less
 .tab-list {
-    &.tab-a {
-    	.set-tab(a);
-    }
-    &.tab-b {
-    	.set-tab(b);
-    }
-    &.tab-c {
-    	.set-tab(c);
-    }
-    &.tab-d {
-    	.set-tab(d);
-    }
-    &.tab-e {
-    	.set-tab(e);
-    }
+	&.tab-a {
+		.set-tab(a);
+	}
+	&.tab-b {
+		.set-tab(b);
+	}
+	&.tab-c {
+		.set-tab(c);
+	}
+	&.tab-d {
+		.set-tab(d);
+	}
 }
 
 ```
