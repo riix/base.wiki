@@ -43,9 +43,9 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 동적 UI를 구성하는 웹요소를 편의상 [모듈](Module)로 칭합니다. 
 이 자원들은 Javascript의 의존성이 높습니다.
 
-## 파일 및 폴더 구성
+## 안내 문서 바로가기
 
-[파일 및 폴더 구성](Files) 문서를 참고해주세요.
+### [파일 및 폴더 구성](Files) 문서를 참고해주세요.
 
 ### [Javascript Files](Javascript-Files)
 
@@ -54,5 +54,3 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 ### [CSS Files](CSS-Files)
 
 ### [HTML Files](HTML-Files)
-
-#### Snippet
