@@ -5,7 +5,7 @@ Daum에서 제공하는 API를 이용하여 지도를 삽입합니다.
 
 #### Screenshot
 
-![img](http://github.com/riix/base/blob/master/snapshot/map.png)
+![img](https://github.com/riix/base/blob/master/snapshot/map.png)
 
 #### HTML
 
