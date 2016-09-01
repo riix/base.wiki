@@ -1,13 +1,13 @@
 ### Badge & Sticker
 
-* Badge: 인라인 위치에 숫자, 카운트등의 상태를 나타내는 요소
-* Sticker: 썸네일, 이미지등 특정 요소 상위에 플로팅되어 상태를 나타내는 요소
 
-![배지와 스티커](/riix/base/blob/master/snapshot/badge.png?)
+![배지와 스티커](https://github.com/riix/base/raw/master/snapshot/badge.png)
 
 #### HTML
 
 ##### Sticker
+
+썸네일, 이미지등 특정 요소 상위에 플로팅되어 문자/숫자 추가 정보를 나타내는 요소
 
 ````html
 <i class="sticker new"><em>신상품</em></i>
@@ -23,6 +23,8 @@
 
 ##### Badge
 
+인라인 위치에 문자열 추가 정보를 나타내는 요소
+
 ````html
 <i class="badge new"><em>신상품</em></i>
 <i class="badge hot"><em>인기상품</em></i>
@@ -31,6 +33,8 @@
 ````
 
 ##### Count 
+
+인라인 위치에 수치 추가 정보를 나타내는 요소
 
 ````html
 <span class="count"><em>1</em></span>
