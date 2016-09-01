@@ -36,7 +36,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 각 기능은 HTML, LESS, Javascript 로 구성됩니다.
 
 ### Component
-정적인 UI를 구성하는 웹요소를 편의상 [컴포넌트](Component)로 칭합니다.
+정적인 UI를 구성하는 웹요소를 편의상 `컴포넌트(Component)`로 칭합니다.
 이 자원들은 Javascript의 의존성이 없거나 매우 낮습니다.
 
 * [Badge](Badge) - 문자/숫자 추가 표시 정보
@@ -63,7 +63,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 * [Transition](Transition) - CSS 트랜지션 효과
 
 ### Module
-동적 UI를 구성하는 웹요소를 편의상 [모듈](Module)로 칭합니다. 
+동적 UI를 구성하는 웹요소를 편의상 `모듈(Module)`로 칭합니다. 
 이 자원들은 Javascript의 의존성이 높습니다.
 
 #### Module 일반
