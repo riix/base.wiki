@@ -99,3 +99,16 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 * 매뉴얼 초안 완성 - 2016-09-01
 
 ## 수정 요구사항
+
+* Datepickr 수정 max, min date 버그
+* innerWrapper, content 고정 너비값 수정
+* Datepickr 예제 추가
+* Rating 기능
+* Toggle Class
+* Tab Toggle
+* Lazy Load
+* Combobox
+* Mobile Tab Dropdown
+* Mobile Navigation
+* Collapsing Board
+* All Check
