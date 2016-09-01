@@ -45,7 +45,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 
 ## 바로가기
 
-### [파일 및 폴더 구성](Files)
+### [파일 및 폴더 구성](%ED%8C%8C%EC%9D%BC-%EB%B0%8F-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%84%B1)
 
 ### [Javascript Files](Javascript-Files)
 
