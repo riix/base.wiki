@@ -92,7 +92,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 * [Javascript Files](Javascript-Files)
 * [LESS Files](LESS-Files)
 * [CSS Files](CSS-Files)
-* [HTML Files](HTML-Files)
+* [HTML Files (실물예제)](HTML-Files)
 
 ## 작업 내역
 
