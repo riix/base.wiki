@@ -86,7 +86,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 ## 브라우저 호환성(Cross-Browsing)
 Microsoft Internet Explorer 9+, Modern Browsers (Chrome, FF, Opera, Safari)
 
-## 바로가기
+## 디렉토리 및 파일
 
 * [디렉토리 구성](%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%84%B1)
 * [Javascript Files](Javascript-Files)
