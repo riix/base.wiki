@@ -93,11 +93,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 * [CSS Files](CSS-Files)
 * [HTML Files (실물예제)](HTML-Files)
 
-## Log
-
-* 매뉴얼 초안 완성 - 2016-09-01
-
-## Todo
+## 수정요구
 
 * Datepickr 수정 max, min date 버그
 * innerWrapper, content 고정 너비값 수정
@@ -111,3 +107,7 @@ BASE 의 기능 조각은 Component 와 Module 로 나눠집니다.
 * Mobile Navigation
 * Collapsing Board
 * All Check
+
+## 작업내역
+
+* 매뉴얼 초안 완성 - 2016-09-01
