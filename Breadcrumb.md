@@ -1,10 +1,10 @@
 ### Breadcrumb
 
-* 사용자가 브라우징하는 현재 페이지(Location)를 표기하는 요소 (일명 빵부스러기)
+사용자가 브라우징하는 현재 페이지 위치 상태(Location)를 표기하는 요소 (일명 빵부스러기)
 
 #### Screenshot
 
-![capture](/riix/base/blob/master/snapshot/breadcrumb.png)
+![capture](http://github.com/riix/base/raw/master/snapshot/breadcrumb.png)
 
 #### HTML
 ```html
