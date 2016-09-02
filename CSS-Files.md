@@ -12,8 +12,8 @@ additional.css // 운영유지보수 장치
 <link rel="publisher" href="http://epasscni.com" />
 <link rel="stylesheet" href="../css/normalize-4.1.1.custom.css" />
 <link rel="stylesheet" href="../css/fontium.css" />
-<link rel="stylesheet" href="../css/module.css" /><!-- less compiled css -->
+<link rel="stylesheet" href="../css/module.css" />
 <link rel="stylesheet" href="../css/plugin.css" />
-<link rel="stylesheet" href="../css/style.css" /><!-- less compiled css -->
+<link rel="stylesheet" href="../css/style.css" />
 <link rel="stylesheet" href="../css/additional.css" />
 ```
